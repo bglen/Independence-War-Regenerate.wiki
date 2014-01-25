@@ -28,7 +28,7 @@ Independence War Regenerate is a standalone total remake of the original Indepen
 [[Infinity Battle]]
 
 [[Missions]]
-### Ships
+### [[Ship List]]
 [[Bastille Class Destroyer]]
 
 [[Blitz Class C Fighter]]
@@ -58,6 +58,8 @@ Independence War Regenerate is a standalone total remake of the original Indepen
 [[S Fighter Mark II]]
 
 [[Tariq Class Patrol Combatant(PatCom)]]
+
+[[Lander Ship-Tank]]
 
 ### Other
 [[Salt Lake Base]]
