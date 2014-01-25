@@ -9,6 +9,8 @@ Despite its better armor, a Dreadnaught is unprotected at its rear and is just a
 
 ### NSO-401 Command Sections
 
+![](http://imgur.com/19ir9ef)
+
 Length: 25.70 Meters
 Width: 29.5 Meters
 
@@ -16,9 +18,13 @@ The NSO-401 is the command center, or bridge of a Dreadnaught Class Corvette. Th
 
 ### Fuel Tanks and Engineering Crawl Spaces
 
+![](http://imgur.com/huu0Yh8)
+
 The fuel tanks are located at the forward section of the Corvette under the large lettering on the hull- or in the case of the Spartacus- the painted nameplate. The Dreadnaught Class Corvette uses liquid fuel compressed form. The fuel section also contains engineering crawlspaces that are not accessible during normal flight due to heat and radiation extremes on the human body.
 
 ### Accelerator Ring
+
+![](http://imgur.com/RISjLMA)
 
 Accelerated fuel particles, called Liquefied Fusion Premix (LFP), are injected into the ring where the stream is accelerated faster and faster by the 36 magnetic particle accelerators that form the ring. After the acceleration, the particles move into the reaction chamber where they impact the reaction surface, a spongiform Neutronium. The actual fusion reaction takes place in the small pits of the reaction surface, also known as the target.
 
@@ -30,6 +36,8 @@ There is another energy reserve on the Dreadnaught/Spartacus: the accumulator sy
 
 ### Port and Starboard Accommodation Module
 
+![](http://imgur.com/GTrEYIm)
+
 Length: 32.87 Meters
 Max. Width: 71.5 Meters
 
@@ -39,17 +47,23 @@ The Accommodation Module forms the upper saucer of the Dreadnaught Class Corvett
 
 ### Universal Docking Collar
 
+![](http://imgur.com/QsRn7y5)
+
 Along the central axis of a corvette houses a cylinder that runs the entire height of a Dreadnaught Class Corvette. At each end of the Corvette is the Universal Docking Collar (UDC). The UDC uses magnetic clamps to form an strong, airtight seal with any vessel no matter what type or condition the ship or its docking equipment is in. If a ship is damaged, a UDC-equipped vessel can attach itself to the damaged ships'  hull and simply cut a hole to form a new access way.
 
 ### Weapon Systems
 
 #### PBCs
 
+![](http://imgur.com/NZdicGz)
+
 Charged particles are tapped from the collider ring and directed towards the PBC, where it is held in a small accumulator, where it goes around, and around, around until the gunner fires the cannon. Upon firing, the particle charge is neutralized in the cannon emitter and the shot moves away from the Corvette at a very high velocity. The discharge delivers a powerful "bolt" of high energy that is capable of cutting through a vessel or can even do more damage.
 
 Each cannon on a Dreadnaught Class Corvette (one facing the rear, one facing forward if the ship is in standard configuration) is mounted on gimbals which enable a 20° firing angle.
 
 #### Missile Systems
+
+![](http://imgur.com/7c1LAPZ)
 
 The Dreadnaught Class Corvette is equipped with a launching system for ancillary such as military missiles, scientific probes, service drones, remote missile warheads, and ECM flares. The magazines are closed in order to protect their contents. In the case of the original Dreadnaught Class, the upper portion of the magazines house the storage and loading mechanisms, and the lower portions contain the launch-tubes.
 
@@ -71,6 +85,12 @@ The Spartacus' aggressor shields were damaged in a previous incident. They have 
 
 ### Thrusters
 
+![](http://imgur.com/3aDiXWZ)
+
+[Imgur](http://i.imgur.com/3aDiXWZ)
+
 The main thrusters of a Dreadnaught Class Corvette emit a reaction mass causing the ship to move in the opposite direction of this mass. The main thrusters on the NSO-929 are equipped with "thrasher" vents as to make the plasma discharge more powerful.
+
+![](http://imgur.com/qliZuHv)
 
 The plasma itself comes from the plasma grid, of which the plasma from the collider ring is kept. The grids not only contain the plasma using magnetic fields, but they also keep it at a high pressure and temperature. The grid feeds every thruster as the bloodstream does a cell. The thrusters are used to control forward and attitude control and are very powerful, thus making the Dreadnaught Class Corvette a very maneuverable ship for its mass.
