@@ -1,0 +1,1 @@
+Salt Lake Base is a Commonwealth station in orbit around Earth. For many missions, this is the starting base for the Dreadnaught.
