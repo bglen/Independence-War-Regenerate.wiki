@@ -20,6 +20,7 @@ Independence War Regenerate is a standalone total remake of the original Indepen
 - Totally new multiplayer mode
 
 ## Useful links
+[www.i-war2.com](www.i-war2.com)
 
 ## Wiki Contents
 ### Gameplay
