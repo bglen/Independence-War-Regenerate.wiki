@@ -5,3 +5,7 @@ The PatCom has a full-fledged PBC cannon mounted on the top of the ship, right o
 However, this ship shares similar weaknesses to the [[Puffin Class Tug]] in that it only has a single upper LDA, leaving the bottom and rear sections exposed to fire. Note that this LDA is stronger than that of a tug, and-like the cannon- is comparable to a corvette LDA. Despite the single cannon and single LDA, the PatCom can be quite an effective and lethal warship.
 
 The PatCom is also commanded by the [[NSO-401 Command Section]], which can be easily switched between other PatComs and the [[Dreadnaught Class Corvette]].
+
+####Sources:
+
+http://www.dreadnt.com/
