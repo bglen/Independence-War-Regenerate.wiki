@@ -3,3 +3,7 @@ Probably one of the most dangerous ships in the fleet, the destroyer is a combin
 A destroyer can use its pylon-mounted guns to fire in the rearward direction. The most useful tools against these ships are aggressor shields and disrupter missiles. With those, you can easily ram a destroyer a few times to kill it, or scramble its circuits for a little bit and move in for a good PBC shot.
 
 You can take out the pylon guns fairly easily from a position below them, where their LDA coverage is weakest. From there, you can get close to the hull and damage it.
+
+####Sources:
+
+http://www.dreadnt.com/
