@@ -3,12 +3,16 @@ Welcome to the Independence-War-Regenerate wiki!
 Independence War Regenerate is a standalone total remake of the original Independence War Defiance space sim made in the Unity game engine.
 
 ## Already Implemented
-
-## To Be Implemented
+- New Graphics
+ - improved Dreadnaught Class Corvette model(nearly complete)
+ - improved NSO-401 Command Section(nearly complete)
+ - improved NSO-402 Accommodation Modules(port & starboard, done)
+## Features
 - Same newtonian physics and control layout style
 - Remakes of original and Defiance missions
+ - cut scenes will be rendered in real-time
  - Original gameplay will be preserved
- - realtime rendering of player ship while paused(similar to quit screen)
+ - real-time rendering of player ship while paused(similar to quit screen)
  - Option to turn on free roaming interstellar travel after completion of campaign
 - Redone [[Infinity Battle]] mode with unlock-able ships(based on high score)
 - Improved Graphics
@@ -17,7 +21,7 @@ Independence War Regenerate is a standalone total remake of the original Indepen
  - 3d cockpit for Dreadnaught
  - New planet model/textures
  - 3d menu
-- Totally new multiplayer mode
+- Completely new multiplayer mode
 
 ## Useful links
 [www.i-war2.com](www.i-war2.com)
