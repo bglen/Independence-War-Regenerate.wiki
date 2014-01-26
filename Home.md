@@ -7,6 +7,7 @@ Independence War Regenerate is a standalone total remake of the original Indepen
  - improved Dreadnaught Class Corvette model(nearly complete)
  - improved NSO-401 Command Section(nearly complete)
  - improved NSO-402 Accommodation Modules(port & starboard, done)
+
 ## Features
 - Same newtonian physics and control layout style
 - Remakes of original and Defiance missions
