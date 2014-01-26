@@ -85,3 +85,7 @@ The main thrusters of a Dreadnaught Class Corvette emit a reaction mass causing 
 ![](i.imgur.com/qliZuHv.gif)
 
 The plasma itself comes from the plasma grid, of which the plasma from the collider ring is kept. The grids not only contain the plasma using magnetic fields, but they also keep it at a high pressure and temperature. The grid feeds every thruster as the bloodstream does a cell. The thrusters are used to control forward and attitude control and are very powerful, thus making the Dreadnaught Class Corvette a very maneuverable ship for its mass.
+
+####Sources:
+
+http://www.dreadnt.com/
