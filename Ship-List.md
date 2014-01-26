@@ -26,7 +26,7 @@ WIP
 
 [[Drone]]
 
-[[NSO-402 Command Section]]
+[[NSO-401 Command Section]]
 
 [[COSA Corvette]]
 
