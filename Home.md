@@ -28,38 +28,9 @@ Independence War Regenerate is a standalone total remake of the original Indepen
 [[Infinity Battle]]
 
 [[Missions]]
-### [[Ship List]]
-[[Bastille Class Destroyer]]
 
-[[Blitz Class C Fighter]]
+[[Ship List]]
 
-[[Cargo Pod]]
+[[Ship ID Designations]]
 
-[[Carrier]]
-
-[[COSA Corvette]]
-
-[[COSA Fighter]]
-
-[[COSA PatCom]]
-
-[[Danube Class Cruiser]]
-
-[[Dreadnaught Class Corvette]]
-
-[[Freighter]]
-
-[[Fuel Tanker]]
-
-[[Puffin Class Tug]]
-
-[[S Fighter Mark I]]
-
-[[S Fighter Mark II]]
-
-[[Tariq Class Patrol Combatant(PatCom)]]
-
-[[Lander Ship-Tank]]
-
-### Other
-[[Salt Lake Base]]
+[[Star Map]]
