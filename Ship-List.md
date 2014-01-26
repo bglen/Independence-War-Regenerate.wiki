@@ -5,6 +5,8 @@ WIP
 
 [[Puffin Class Tug]]
 
+[[Puffin Class Tug Command Section]]
+
 [[Bastille Class Destroyer]]
 
 [[Danube Class Cruiser]]
@@ -14,6 +16,14 @@ WIP
 [[S-Fighter Mark I]]
 
 [[S-Fighter Mark II]]
+
+[[Cargo Pod]]
+
+[[Fuel Tanker]]
+
+[[Drone]]
+
+[[NSO-402 Command Section]]
 
 [[COSA Corvette]]
 
