@@ -9,7 +9,7 @@ WIP
 
 [[Danube Class Cruiser]]
 
-[[C Fighter]]
+[[Blitz Class C-Fighter]]
 
 [[S Fighter Mark I]]
 
