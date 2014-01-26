@@ -1,1 +1,1 @@
-WIP
+The standard command section for the Puffin Class tug is a small cylindrical ship able to dock and detach with the specialized Puffin command section port and the standard docking ports seen on most other ships.
