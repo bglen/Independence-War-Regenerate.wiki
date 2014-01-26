@@ -26,6 +26,7 @@ Independence War Regenerate is a standalone total remake of the original Indepen
 
 ## Useful links
 [www.i-war2.com](www.i-war2.com)
+
 [http://www.dreadnt.com/](http://www.dreadnt.com/)
 
 ## Wiki Contents
