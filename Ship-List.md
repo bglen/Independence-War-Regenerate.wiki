@@ -11,9 +11,9 @@ WIP
 
 [[Blitz Class C-Fighter]]
 
-[[S Fighter Mark I]]
+[[S-Fighter Mark I]]
 
-[[S Fighter Mark II]]
+[[S-Fighter Mark II]]
 
 [[COSA Corvette]]
 
