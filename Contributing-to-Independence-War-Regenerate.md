@@ -1,3 +1,5 @@
+Need something to work on? Look at the [Issues Section.](https://github.com/bglen/Independence-War-Regenerate/issues)
+
 ## What You Should Know
 
 - I-War Regenerate is being developed in  the Unity3D game engine
