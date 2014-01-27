@@ -2,6 +2,8 @@ Welcome to the Independence-War-Regenerate wiki!
 
 Independence War Regenerate is a standalone total remake of the original Independence War Defiance space sim made in the Unity game engine.
 
+[[Contributing to Independence War Regenerate]]
+
 ## Already Implemented
 - New Graphics
  - improved Dreadnaught Class Corvette model(nearly complete)
