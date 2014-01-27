@@ -1,6 +1,6 @@
 Enter the player history and missions screen and click inside the history box. Type darkgoat (case-sensitive) to enable cheat mode. The word "Outcome" and a number will appear below each mission to confirm correct code entry. Then, enter one of the following codes at the indicated screen to activate its corresponding cheat function.
 
-####Activated in Player History
+###Activated in Player History
 
 * Add selected mission to history   [Left Shift] + [Backspace]
 
