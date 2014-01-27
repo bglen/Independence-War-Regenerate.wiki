@@ -35,6 +35,8 @@ Independence War Regenerate is a standalone total remake of the original Indepen
 ### Gameplay
 [[Cut Scenes]]
 
+[[Cheats]]
+
 [[Infinity Battle]]
 
 [[Missions]]
