@@ -10,7 +10,7 @@
  - for infinity battle/instant action, where free interstellar travel has been unlocked, there would be a separate set of scenes created
 - all ships/stations/entites should be stored as prefabs(see how Unity games are made)
 
-### Concerning creation of art(textures/models/audio)
+### Creation of Art(textures/models/audio)
 
 - Unity prefers .blend(Blender) and .fbx model files
 - when making models, make sure they are to scale(although they can be re-sized in Unity)
