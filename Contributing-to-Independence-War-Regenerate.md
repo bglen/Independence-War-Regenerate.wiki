@@ -2,6 +2,7 @@ Need something to work on? Look at the [Issues Section.](https://github.com/bgle
 
 ## What You Should Know
 
+- All development, bug testing, script making should be done in the Instant Action scene
 - I-War Regenerate is being developed in  the Unity3D game engine
 - As such, the entire game is made using scripts attached to gameObjects and prefabs
 - Missions are created using scene files
@@ -18,4 +19,4 @@ Need something to work on? Look at the [Issues Section.](https://github.com/bgle
 - when making models, make sure they are to scale(although they can be re-sized in Unity)
 - when modeling put in a good amount of detail(we can always remove detail later)
 - a good way to keep everything in model to scale is to build on the original models(or use as reference layer)
-- all moving/detachable/interchangeable parts should be separate models
+- all moving/detachable/interchangeable parts should be separate models(corvette pbc is a separate model)
