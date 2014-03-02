@@ -22,6 +22,7 @@ Independence War Regenerate is a standalone total remake of the original Indepen
  - improved Gunstar model(in progress)
  - improved Gunstar Turret model(in progress)
 - Gameplay
+ - Basic ship Physics Model(in progress)
 
 ## Features
 - Same newtonian physics and control layout style
