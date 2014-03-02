@@ -5,11 +5,23 @@ Independence War Regenerate is a standalone total remake of the original Indepen
 [[Contributing to Independence War Regenerate]]
 
 ## Already Implemented
-- New Graphics
+- Graphics
+ - improved sun flares/lighting
  - improved Dreadnaught Class Corvette model(done)
+ - Fully Modeled 3D interior for the Command Section
  - improved NSO-401 Command Section(done)
  - improved NSO-402 Accommodation Modules(port & starboard, done)
- - improved pbc model
+ - improved pbc model(done)
+ - improved Patcom model(in progress)
+ - improved Light PBC(Patcom PBC) model(in progress)
+ - improved Destroyer model(in progress)
+ - improved Destroyer Turret model(in progress)
+ - improved Cruiser model(in progress)
+ - improved Puffin Tug model(in progress)
+ - improved Puffin Command-Section model(in progress)
+ - improved Gunstar model(in progress)
+ - improved Gunstar Turret model(in progress)
+- Gameplay
 
 ## Features
 - Same newtonian physics and control layout style
