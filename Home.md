@@ -45,6 +45,12 @@ Independence War Regenerate is a standalone total remake of the original Indepen
 
 [http://www.dreadnt.com/](http://www.dreadnt.com/)
 
+## Development Resources
+
+[Making Shield Textures](http://stopsecretdesign.wordpress.com/2011/11/25/stopsecret-spaceship-shield-shader-ssssss/)
+
+[Way of Adding Detail to Space Stations](http://stopsecretdesign.wordpress.com/2011/09/20/blender-spaceship-tutorial/)
+
 ## Wiki Contents
 ### Gameplay
 [[Cut Scenes]]
