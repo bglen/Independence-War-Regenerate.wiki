@@ -1,0 +1,1 @@
+G-KON is a giant Navy station located at the L4 point near earth.
