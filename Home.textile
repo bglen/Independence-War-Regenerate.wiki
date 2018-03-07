@@ -27,12 +27,13 @@ Independence War Regenerate is a standalone total remake of the original Indepen
  - Basic ship Physics Model(in progress)
 
 ## Features
-- Same newtonian physics and control layout style
-- Remakes of original and Defiance missions
+- Same awesome newtonian physics and control layout style
+- Remakes of original I-War and Defiance missions
  - cut scenes will be rendered in real-time
  - Original gameplay will be preserved
- - real-time rendering of player ship while paused(similar to quit screen)
+ - real-time rendering of player ship while paused(similar to the quit screen)
  - Option to turn on free roaming interstellar travel after completion of campaign
+- The ability to fly different kinds of ships
 - Redone [[Infinity Battle]] mode with unlock-able ships(based on high score)
 - Improved Graphics
  - New starfields
@@ -40,7 +41,7 @@ Independence War Regenerate is a standalone total remake of the original Indepen
  - 3d cockpit for Dreadnaught
  - New planet model/textures
  - 3d menu
-- Completely new multiplayer mode
+- Potential Multiplayer Infinity Battle Mode
 
 ## Useful links
 [www.i-war2.com](www.i-war2.com)
