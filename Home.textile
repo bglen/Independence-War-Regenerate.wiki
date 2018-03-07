@@ -34,6 +34,7 @@ Independence War Regenerate is a standalone total remake of the original Indepen
  - real-time rendering of player ship while paused(similar to the quit screen)
  - Option to turn on free roaming interstellar travel after completion of campaign
 - The ability to fly different kinds of ships
+- Lingering of debris after ships have been destroyed, can contact player's hull and cause minor damage
 - Redone [[Infinity Battle]] mode with unlock-able ships(based on high score)
 - Improved Graphics
  - New starfields
