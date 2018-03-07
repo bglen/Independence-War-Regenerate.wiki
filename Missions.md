@@ -41,3 +41,6 @@ In Independence War Regenerate, missions will be recreations of the original mis
 29. At All Costs
 30. Retribution
 31. Impeachment
+
+### Additional Missions
+After completion of the campaign(or enabling through cheats), additional user-created missions can be unlocked that can take advantage of new features, such as the ability to pilot different types of ships, boarding, hijacking, etc.
