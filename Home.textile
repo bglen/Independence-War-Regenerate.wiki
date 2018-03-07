@@ -7,11 +7,12 @@ Independence War Regenerate is a standalone total remake of the original Indepen
 ## Already Implemented
 - Graphics
  - improved sun flares/lighting
- - hi-res remakes of star maps(in progress, Wolf 359 done)
+ - hi-res remakes of star maps(WIP, Wolf 359 has been done)
  - improved Dreadnaught Class Corvette model(done)
- - Fully Modeled 3D interior for the Command Section
+ - Fully Modeled 3D interior for the Command Section, work in progress
  - improved NSO-401 Command Section(done)
  - improved NSO-402 Accommodation Modules(port & starboard, done)
+ - completely new Salt-Lake Station model
  - improved pbc model(done)
  - improved Patcom model(in progress)
  - improved Light PBC(Patcom PBC) model(in progress)
