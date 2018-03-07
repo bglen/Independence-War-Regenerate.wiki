@@ -9,13 +9,14 @@ Independence War Regenerate is a standalone total remake of the original Indepen
  - improved sun flares/lighting
  - hi-res remakes of star maps(WIP, Wolf 359 has been done)
  - improved Dreadnaught Class Corvette model(done)
- - Fully Modeled 3D interior for the Command Section, work in progress
+ - reconstructed Newtonian ship movement(nearly done, needs tweaking)
+ - completely new 3D interior for the Command Section(in progress)
  - improved NSO-401 Command Section(done)
  - improved NSO-402 Accommodation Modules(port & starboard, done)
- - completely new Salt-Lake Station model
- - improved pbc model(done)
+ - completely new Salt-Lake Station model(done)
+ - improved PCB model(done)
  - improved Patcom model(in progress)
- - improved Light PBC(Patcom PBC) model(in progress)
+ - improved Light PBC(for Patcom) model(in progress)
  - improved Destroyer model(in progress)
  - improved Destroyer Turret model(in progress)
  - improved Cruiser model(in progress)
@@ -25,6 +26,29 @@ Independence War Regenerate is a standalone total remake of the original Indepen
  - improved Gunstar Turret model(in progress)
 - Gameplay
  - Basic ship Physics Model(in progress)
+
+## What Needs to be Implemented
+- Textures
+ - Corvette
+ - Command Section
+ - Command Secton Interior
+ - Salt Lake Base
+- Game Mechanics
+ - Proper distance scaling for planets needs to be worked out
+ - Weapons
+  - Firing PCBs
+   - PCB effects and sound
+  - weapon selection(PCBs, rapid-fire PCBS, missiles, etc)
+   - general missile, LSDi missile, Disruptor missile models and textures
+ - Command Section Interior Functionality
+  - Switching between workstations
+  - Speed Indicator
+  - Navigation and Ship Target Selector(in Command Section)
+  - Ship Movement Buttons(dock, wingman target, LDS mode, seen in bottom left of original I-War comsec)
+- Sound
+ - Radio Chatter
+ - Background hum of player ship
+
 
 ## Features
 - Same awesome newtonian physics and control layout style
